@@ -1,0 +1,9 @@
+{
+  "name": "dfplayer-mini-fr",
+  "version": "0.0.1",
+  "description": "Extension pour piloter un DFPlayer Mini (lecture MP3) depuis un micro:bit en français",
+  "dependencies": { "core": "*" },
+  "files": [ "main.ts", "README.md" ],
+  "license": "MIT",
+  "public": true
+}
